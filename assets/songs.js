@@ -33,5 +33,23 @@ window.SONGS = [
     title: "終生老友",
     artist: "朱彥安、張詩莉",
     file: "songs/zhong-sheng-lao-you.html"
+  },
+  {
+    slug: "bi-sha-ji",
+    title: "必殺技",
+    artist: "古巨基",
+    file: "songs/bi-sha-ji.html"
+  },
+  {
+    slug: "ni-man-wo-man",
+    title: "你瞞我瞞",
+    artist: "陳柏宇",
+    file: "songs/ni-man-wo-man.html"
+  },
+  {
+    slug: "ai-yu-cheng",
+    title: "愛與誠",
+    artist: "古巨基",
+    file: "songs/ai-yu-cheng.html"
   }
 ];

@@ -310,6 +310,11 @@
         --line-height: 3.1;
       }
 
+      body.large-text .line {
+        font-size: var(--font-size);
+        line-height: var(--line-height);
+      }
+
     }
 
 
