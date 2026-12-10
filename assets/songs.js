@@ -51,5 +51,11 @@ window.SONGS = [
     title: "愛與誠",
     artist: "古巨基",
     file: "songs/ai-yu-cheng.html"
+  },
+  {
+    slug: "mei-yi-ge-ming-tian",
+    title: "每一個明天",
+    artist: "陳奕迅",
+    file: "songs/mei-yi-ge-ming-tian.html"
   }
 ];
